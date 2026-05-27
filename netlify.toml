@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# Note: Netlify will automatically detect Next.js and use the @netlify/plugin-nextjs
+# configuration. This netlify.toml file ensures that the build settings are 
+# pre-configured so you don't have to enter them manually in the UI.
